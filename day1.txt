@@ -1,0 +1,14 @@
+Define Array with Size Datatype
+	int myarr[5] = [] 
+Take number from user 
+	print
+	scanf 
+According to Number Take values from user 
+	for(i=0;i<5;i++){
+		scanf myarr[i]
+	}
+	Filter Data
+	
+Print Array Data 
+
+	printf("%d")
