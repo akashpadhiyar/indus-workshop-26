@@ -1,5 +1,6 @@
 Define Array with Size Datatype
 	int myarr[5] = [] 
+ demo
 Take number from user 
 	print
 	scanf 
